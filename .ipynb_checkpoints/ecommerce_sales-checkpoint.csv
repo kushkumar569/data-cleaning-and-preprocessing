@@ -1,0 +1,104 @@
+Customer ID,Order ID,Order Date,Product,Category,Quantity,Price,Payment Method,Status,Total
+100,41285,11/22/2024,Blender,Home,3.0,38,Cash on Delivery,Shipped,114.0
+101,35783,07/05/2025,Smartphone,Electronics,2.0,0,PayPal,Processing,NA
+102,84355,12/23/2024,Tennis Racket,Sports,1.0,389,PayPal,Delivered,389.05
+103,57811,03/19/2025,Science,Books,5.0,233,PayPal,Processing,1169.6
+104,93614,10/20/2025,Biography,Books,1.0,552,Cash on Delivery,Processing,552.51
+105,22442,11/20/2024,Tennis Racket,Sports,3.0,122,Cash on Delivery,Cancelled,366.18
+106,25885,02/02/2025,Blender,Home,0.0,978,Bank Transfer,Processing,NA
+107,89122,01/03/2025,Biography,Books,5.0,587,PayPal,Returned,2938.4
+108,64400,10/23/2025,Science,Books,1.0,600,Cash on Delivery,Processing,600.29
+109,18512,05/03/2025,Tennis Racket,Sports,5.0,168,Credit Card,Shipped,841.7
+110,61020,09/26/2025,Basketball,sports,5.0,0,Cash on Delivery,Cancelled,NA
+111,72349,10/22/2025,Comics,Books,2.0,865,Credit Card,Returned,1731.54
+112,80867,03/02/2025,Shoes,Clothing,4.0,752,Bank Transfer,Delivered,3008.52
+113,23994,07/24/2025,Fiction,Books,1.0,411,Credit Card,Processing,411.81
+114,77417,Unknown,Smartphone,Electronics,2.0,413,Cash on Delivery,Shipped,826.26
+115,72778,01/10/2025,Fiction,Books,2.0,796,Cash on Delivery,Returned,1115.576
+116,63660,10/30/2025,Microwave,Home,4.0,0,Cash on Delivery,Processing,NA
+117,72751,02/12/2025,Blender,electronic,-2.0,10000,Cash on Delivery,Processing,-20000.0
+118,96061,05/31/2025,Science,Books,5.0,247,PayPal,Processing,1239.1
+119,76016,12/19/2024,Basketball,Sports,4.0,438,Cash on Delivery,Processing,1752.76
+120,14659,06/13/2025,Yoga Mat,ELECTRONICS,5.0,300,Credit Card,Cancelled,NA
+121,80067,10/11/2025,Basketball,Sports,4.0,523,Credit Card,Delivered,2092.04
+122,21443,05/16/2025,Microwave,Home,2.0,556,PayPal,Shipped,1113.86
+123,11314,10/06/2025,Vacuum,electronic,3.0,615,Cash on Delivery,Cancelled,1847.73
+124,46136,05/31/2025,Comics,Books,5.0,0,PayPal,Cancelled,NA
+125,23202,02/09/2025,Comics,Books,4.0,765,PayPal,Shipped,3062.76
+126,11261,05/18/2025,Shoes,Clothing,4.0,836,Bank Transfer,Cancelled,3347.2
+127,65482,05/12/2025,Blender,Home,5.0,336,Bank Transfer,Returned,1680.1
+128,12270,11/10/2024,Lamp,electronics,3.0,898,Bank Transfer,Delivered,2696.07
+129,48863,06/22/2025,Science,Books,4.0,736,Bank Transfer,Returned,2946.84
+130,34007,08/15/2025,Tennis Racket,Sports,2.0,0,Bank Transfer,Processing,NA
+131,91396,06/11/2025,Lamp,Home,5.0,616,PayPal,Shipped,3083.15
+132,40186,04/02/2025,Yoga Mat,ELECTRONICS,1.0,266,PayPal,Delivered,266.7
+133,68182,12/05/2024,Biography,Unknown,5.0,343,Credit Card,Shipped,1716.2
+134,16585,10/04/2025,T-shirt,Clothing,-5.0,591,PayPal,Shipped,-2957.65
+135,33656,02/09/2025,Smartwatch,electronics,4.0,446,Cash on Delivery,Cancelled,1784.76
+136,20985,06/12/2025,Headphones,Unknown,1.0,696,Credit Card,Delivered,696.71
+137,91254,02/23/2025,Vacuum,Home,3.0,100,Cash on Delivery,Delivered,-300.0
+138,34319,08/09/2025,Lamp,Home,1.0,531,PayPal,Processing,531.06
+139,38418,02/09/2025,Smartphone,Electronics,2.0,681,Credit Card,Cancelled,1362.76
+140,67096,02/26/2025,Fiction,Books,4.0,588,Credit Card,Returned,2355.92
+141,45059,02/13/2025,Fiction,Books,3.0,546,Cash on Delivery,Returned,1638.12
+142,69018,10/30/2025,Shoes,Clothing,5.0,645,Credit Card,Shipped,2258.41
+143,14329,07/11/2025,T-shirt,Clothing,5.0,826,Bank Transfer,Cancelled,4133.85
+144,89452,01/27/2025,Football,Sports,5.0,849,Bank Transfer,Processing,4245.35
+145,75314,05/01/2023,Laptop,Electronics,2.0,860,Bank Transfer,Returned,1721.98
+146,32755,07/09/2025,Basketball,electronic,2.0,705,Bank Transfer,Processing,1410.84
+147,80707,05/01/2025,Jacket,Clothing,4.0,596,Cash on Delivery,Shipped,2384.6
+148,38423,03/13/2025,Tennis Racket,Sports,1.0,660,Cash on Delivery,Returned,660.98
+149,95911,06/29/2025,Comics,Books,5.0,896,Bank Transfer,Cancelled,4481.9
+150,76902,11/27/2024,Yoga Mat,Sports,1.0,206,Credit Card,Returned,206.19
+151,56552,07/01/2025,Comics,Books,2.0,457,PayPal,Processing,640.024
+152,72869,09/22/2025,Lamp,Home,3.0,233,PayPal,Returned,699.33
+153,29721,07/16/2025,Yoga Mat,Sports,4.0,278,Cash on Delivery,Processing,1115.6
+154,95990,02/21/2025,Blender,Home,5.0,789,Cash on Delivery,Cancelled,3948.2
+155,20182,05/01/2025,shoes,Clothing,1.0,40,PayPal,Returned,40.95
+156,34679,11/28/2024,Jeans,Clothing,2.0,0,Bank Transfer,Shipped,NA
+157,34407,11/06/2025,Jacket,Clothing,4.0,275,Bank Transfer,Processing,1100.4
+158,35817,04/05/2025,Smartwatch,Electronics,1.0,933,Cash on Delivery,Shipped,933.58
+159,98162,07/28/2025,Microwave,Home,3.0,163,PayPal,Shipped,489.48
+160,96037,01/03/2025,Science,Books,5.0,242,Cash on Delivery,Returned,1212.6
+161,27653,12/15/2024,Science,Books,4.0,209,Bank Transfer,Shipped,837.28
+162,27743,05/19/2025,Blender,Home,2.0,155,Credit Card,Returned,311.52
+163,24378,01/05/2023,Smartwatch,Electronics,3.0,235,Cash on Delivery,Shipped,705.78
+164,23010,02/09/2025,Tennis Racket,Sports,0.0,587,Credit Card,Returned,NA
+165,55695,11/08/2024,Shoes,Clothing,2.0,443,Credit Card,Delivered,886.26
+166,97756,07/03/2025,T-shirt,electronics,2.0,569,Cash on Delivery,Shipped,1138.76
+167,30329,08/07/2025,Basketball,Sports,0.0,593,Cash on Delivery,Processing,NA
+168,53430,11/04/2025,Biography,Books,2.0,141,PayPal,Cancelled,282.98
+169,75539,08/12/2025,Basketball,Sports,1.0,582,Credit Card,Returned,582.13
+170,21530,10/03/2025,Jeans,Clothing,5.0,741,Bank Transfer,Processing,3708.15
+171,99790,12/06/2024,Shoes,Clothing,3.0,688,PayPal,Processing,2066.04
+172,48008,11/18/2024,Comics,Books,2.0,942,Bank Transfer,Returned,1885.52
+173,42171,10/11/2025,Lamp,Home,5.0,351,Credit Card,Shipped,1759.45
+174,16766,09/20/2025,Microwave,ELECTRONICS,4.0,187,Credit Card,Returned,749.92
+175,56651,02/24/2025,Headphones,Electronics,1.0,111,Credit Card,Processing,111.36
+176,95794,07/22/2025,Comics,Books,5.0,530,Cash on Delivery,Shipped,2652.6
+177,64136,07/28/2025,Laptop,Electronics,1.0,69,Bank Transfer,Returned,69.48
+178,89906,09/18/2025,Tennis Racket,Sports,3.0,472,PayPal,Returned,1416.42
+179,99328,09/03/2025,Yoga Mat,Sports,3.0,868,PayPal,Delivered,2606.01
+180,86629,03/26/2025,Laptop,Unknown,2.0,418,Credit Card,Processing,836.76
+181,54481,12/29/2024,Smartphone,Unknown,1.0,266,Cash on Delivery,Cancelled,266.48
+182,79672,08/03/2025,Shoes,Unknown,4.0,538,PayPal,Processing,2153.4
+183,20916,03/10/2025,Shoes,Clothing,5.0,0,Cash on Delivery,Returned,NA
+184,67799,02/15/2025,Jeans,Unknown,4.0,101,Bank Transfer,Processing,404.76
+185,57123,08/14/2025,Football,Sports,2.0,730,Cash on Delivery,Cancelled,1023.288
+186,90569,10/06/2025,Laptop,Electronics,1.0,365,Bank Transfer,Delivered,365.34
+187,41292,11/19/2024,Smartphone,Electronics,3.0,882,Bank Transfer,Returned,2648.88
+188,58590,11/19/2024,Microwave,Home,5.0,504,Cash on Delivery,Shipped,2520.25
+189,30627,08/14/2025,Lamp,Home,1.0,814,Cash on Delivery,Returned,814.68
+190,38469,06/29/2025,Vacuum,Home,1.0,920,Bank Transfer,Processing,920.37
+191,41810,07/18/2025,Fiction,Books,2.0,881,Cash on Delivery,Returned,1762.04
+192,35144,Unknown,Jacket,Clothing,4.0,203,Credit Card,Returned,NA
+193,42475,06/06/2025,Basketball,Unknown,0.0,522,PayPal,Shipped,NA
+194,69764,02/10/2025,Lamp,Home,5.0,944,Cash on Delivery,Returned,4722.7
+195,82876,06/19/2025,Biography,Books,5.0,817,Cash on Delivery,Returned,4087.3
+196,78384,12/23/2024,Vacuum,Home,0.0,0,PayPal,Delivered,NA
+197,79139,06/23/2025,Blender,Home,1.0,160,PayPal,Cancelled,160.16
+198,14608,07/27/2025,Vacuum,Unknown,2.0,497,Cash on Delivery,Shipped,994.02
+199,82922,01/22/2025,Blender,Home,5.0,372,Credit Card,Shipped,1861.4
+175,56651,02/24/2025,Headphones,Electronics,1.0,111,Credit Card,Processing,77.952
+142,69018,10/30/2025,Shoes,Clothing,5.0,645,Credit Card,Shipped,3226.3
+146,32755,07/09/2025,Basketball,electronic,2.0,705,Bank Transfer,Processing,1410.84
